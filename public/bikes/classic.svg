@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360">
+<rect width="700" height="360" rx="24" fill="#f1f6f3"/>
+<circle cx="190" cy="260" r="68" fill="none" stroke="#263238" stroke-width="18"/>
+<circle cx="520" cy="260" r="68" fill="none" stroke="#263238" stroke-width="18"/>
+<path d="M190 260 L275 155 L390 260 L520 260 L440 145 L350 145" fill="none" stroke="#d94b43" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M275 155 L340 155 L390 260" fill="none" stroke="#263238" stroke-width="14" stroke-linecap="round"/>
+<path d="M410 145 L470 125 L505 145" fill="none" stroke="#263238" stroke-width="13" stroke-linecap="round"/>
+<path d="M260 145 Q315 95 390 125 L430 155 L360 170 L285 170 Z" fill="#d94b43"/>
+<rect x="295" y="112" width="100" height="22" rx="11" fill="#263238"/>
+<path d="M160 180 L225 180" stroke="#263238" stroke-width="12" stroke-linecap="round"/>
+<text x="350" y="45" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#174a3b">CLASSIC CRUISER</text>
+</svg>

@@ -1,0 +1,29 @@
+MotoGO React Project Structure
+
+src/
+  main.jsx
+  App.jsx
+  style.css
+  data.js
+  utils.js
+  components/
+    Navbar.jsx
+    Footer.jsx
+    BikeCard.jsx
+  pages/
+    Home.jsx
+    Bikes.jsx
+    Booking.jsx
+    About.jsx
+    Contact.jsx
+    Login.jsx
+    MyBookings.jsx
+
+public/
+  Images/       <- Add your own photos here
+  bikes/        <- Current sample SVG bike illustrations
+
+Each page has its own JSX file. App.jsx only handles routing and shared layout.
+
+src/pages/Payment.jsx
+src/pages/PaymentSuccess.jsx
